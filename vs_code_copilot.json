@@ -1,0 +1,27 @@
+
+  {
+    "name": "Colibri",
+    "vendor": "customendpoint",
+    "apiKey": "${input:colibriApiKey}",
+    "apiType": "chat-completions",
+    "models": [
+      {
+        "id": "qwen3.8-flash-next-colibri",
+        "name": "Qwen3.8-Flash-Next",
+        "url": "http://10.218.131.37:8000/v1/chat/completions",
+        "toolCalling": false,
+        "vision": false,
+        "maxInputTokens": 28672,
+        "maxOutputTokens": 4096
+      },
+      {
+        "id": "qwen3-coder-30b-a3b-colibri",
+        "name": "Qwen3-Coder-30B-A3B",
+        "url": "http://10.218.131.37:8002/v1/chat/completions",
+        "toolCalling": false,
+        "vision": false,
+        "maxInputTokens": 28672,
+        "maxOutputTokens": 4096
+      }
+    ]
+  }
